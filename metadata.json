@@ -1,0 +1,6 @@
+{
+  "name": "Dawat-e-Khaas",
+  "description": "Luxury Pakistani restaurant website for Dawat-e-Khaas in Dera Ismail Khan featuring charcoal BBQ, karahi, platters, bilingual English/Urdu support, and authentic hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
